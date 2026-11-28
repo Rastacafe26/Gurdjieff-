@@ -20,7 +20,7 @@ Yeni bir rapor başlatmak için: `/heykel-raporu <heykel adı>`
 
 | Slug | Heykel / dikilitaş | Alan | Durum | Rapor |
 |------|--------------------|------|-------|-------|
-| — | (henüz rapor yok) | — | — | — |
+| `dikilitas-43-akbaba` | Dikilitaş 43 ("Akbaba Taşı") — legominizm odaklı | Göbeklitepe, Yapı D | tamamlandı (denetlendi, 2026-11-28) | [RAPOR](dikilitas-43-akbaba/RAPOR.md) |
 
 ## Aday listesi (öneri, henüz araştırılmadı)
 

@@ -2,6 +2,20 @@
 
 PDF'ler **depo kökünde, özgün adlarıyla** durur. Güvenlik için taşınmamış, kopyalanmamış ve yeniden adlandırılmamışlardır. Bu klasörde yalnızca katalog bulunur.
 
+## Okuma yolu (önemli)
+
+Dosya adlarından üçü Unicode NFD biçiminde kaydedilmiş, bu yüzden `Read` aracı bu adlarla dosyayı açamaz. Bunun için `kaynak-kutuphanesi/pdf/` klasöründe özgün dosyaları gösteren **ASCII adlı kısayollar (symlink)** vardır. Okumak için her zaman bu yolları kullan:
+
+| # | Okuma yolu |
+|---|------------|
+| 1 | `kaynak-kutuphanesi/pdf/1-olaganustu-insanlarla-karsilasmalar.pdf` |
+| 2 | `kaynak-kutuphanesi/pdf/2-dorduncu-yol.pdf` |
+| 3 | `kaynak-kutuphanesi/pdf/3-hepsi-ve-her-sey-1.pdf` |
+| 4 | `kaynak-kutuphanesi/pdf/4-gelen-iyiligin-habercisi.pdf` |
+| 5 | `kaynak-kutuphanesi/pdf/5-beelzebubtan-torununa-masallar.pdf` |
+
+Kısayollar yalnızca okuma kolaylığı sağlar. Özgün PDF'ler depo kökünde aynen durur.
+
 ## Kullanım kuralları
 
 1. **Yalnızca okunur.** Hiçbir ajan bu dosyaları değiştiremez, taşıyamaz, yeniden adlandıramaz ya da silemez.
